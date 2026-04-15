@@ -42,3 +42,8 @@ class RegisterSerializer(serializers.ModelSerializer):
             address=validated_data.get('address',''),
             )
         return user
+
+
+class LoginSerializer(serializers.Serializer):
+    username = serializers.CharField()
+    password = serializers.CharField()
